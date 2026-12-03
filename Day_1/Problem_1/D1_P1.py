@@ -21,4 +21,4 @@ for i in range(3):
 	out *= counter[i][0]
 
 with open(output_path, "w") as file:
-    file.write(str(out) + "\n")
+	file.write(str(out) + "\n")
